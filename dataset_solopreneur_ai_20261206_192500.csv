@@ -1,0 +1,5 @@
+Category,Asset Title,Prompt Template,Suggested Price,Monetization Channel
+Marketing,Viral Twitter Thread Generator,"Act as a growth marketer. Write a 5-tweet thread about [TOPIC] that hooks readers in the first line, uses data points, and ends with a strong CTA.",$9.00,Gumroad / LemonSqueezy
+Sales,High-Converting Cold Email Sequence,Write a 3-part cold email sequence for B2B SaaS targeting [ROLE]. Emphasize pain point [PAIN] and offer a low-friction 15-min audit.,$9.00,Gumroad / LemonSqueezy
+Product,Micro-SaaS Feature Specifier,"Draft a lean PRD for a single-feature micro-SaaS solving [PROBLEM]. Include user story, acceptance criteria, and monetization model.",$9.00,Gumroad / LemonSqueezy
+Operations,Customer Support Auto-Triage,"Create a classification prompt for incoming support tickets into Bug, Feature Request, Billing, and General Inquiry with priority scores.",$9.00,Gumroad / LemonSqueezy
