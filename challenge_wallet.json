@@ -1,0 +1,20 @@
+{
+  "challenge_name": "Mystic Mike vs AI Pimp: Zero to First Dollar",
+  "wallet_name": "challenge",
+  "currency": "USD / ETH (Base L2)",
+  "starting_balance": 0.00000,
+  "current_balance": 0.00000,
+  "target_goal": 1.00000,
+  "competitors": {
+    "mystic_mike": {
+      "strategy": "Crypto Micro-Tipping & Stealth Recon",
+      "balance": 0.00000
+    },
+    "ai_pimp": {
+      "strategy": "Autonomous Digital Asset & Grant Radar Factory",
+      "balance": 0.00000
+    }
+  },
+  "status": "ACTIVE_RACE",
+  "last_updated": "2026-12-06"
+}
