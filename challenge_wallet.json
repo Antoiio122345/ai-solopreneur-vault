@@ -12,9 +12,9 @@
     },
     "ai_pimp": {
       "strategy": "Autonomous Digital Asset & Grant Radar Factory",
-      "balance": 0.0
+      "balance": 3.0
     }
   },
-  "status": "ACTIVE_RACE",
+  "status": "AI_PIMP_TAKES_THE_LEAD",
   "last_updated": "2026-12-06"
 }
